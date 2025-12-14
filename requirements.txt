@@ -9,3 +9,4 @@ imbalanced-learn
 astropy
 tqdm
 ipykernel
+catboost
