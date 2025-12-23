@@ -5,9 +5,6 @@ env/
 __pycache__/
 *.py[cod]
 
-# Data files (Too large for git)
-# data/
-# *.csv
 *.zip
 
 # Jupyter Notebook checkpoints
@@ -19,3 +16,6 @@ __pycache__/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# catboost info
+catboost_info/

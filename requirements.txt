@@ -10,3 +10,5 @@ astropy
 tqdm
 ipykernel
 catboost
+optuna
+pyarrow
